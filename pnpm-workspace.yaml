@@ -1,14 +1,16 @@
 autoInstallPeers: true
-catalogs:
-  docs:
-    rspress-plugin-mermaid: ^2.0.0
 configDependencies:
-  "@effected/pnpm-plugin-effected": 0.27.8
-  "@savvy-web/pnpm-plugin-silk": 0.56.0
+  "@effected/pnpm-plugin-effected": 0.28.0
+  "@savvy-web/pnpm-plugin-silk": 0.57.0
+  "@tsdoctor/pnpm-plugin-tsdoctor": 0.2.1
+  "@vitest-agent/pnpm-plugin-vitest-agent": 0.1.5
+  "@okfit/pnpm-plugin-okfit": 0.1.0
 minimumReleaseAgeExclude:
   - "@effected/pnpm-plugin-effected"
   - "@savvy-web/pnpm-plugin-silk"
-  - "@rspack/*"
+  - "@vitest-agent/pnpm-plugin-vitest-agent"
+  - "@tsdoctor/pnpm-plugin-tsdoctor"
+  - "@okfit/pnpm-plugin-okfit"
 packages:
   - library
   - package
