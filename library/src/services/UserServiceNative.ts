@@ -20,8 +20,7 @@ export class UserNotFound extends Data.TaggedError("UserNotFound")<{
 }> {}
 
 export type DeleteResult =
-	| { readonly _tag: "Deleted"; readonly user: User }
-	| { readonly _tag: "NotFound"; readonly id: number };
+	{ readonly _tag: "Deleted"; readonly user: User } | { readonly _tag: "NotFound"; readonly id: number };
 
 export const DeleteResult = {
 	deleted: (user: User): DeleteResult => ({ _tag: "Deleted", user }),

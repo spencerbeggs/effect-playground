@@ -43,8 +43,7 @@ export class UserNotFound extends Data.TaggedError("UserNotFound")<{
  * @public
  */
 export type DeleteResult =
-	| { readonly _tag: "Deleted"; readonly user: User }
-	| { readonly _tag: "NotFound"; readonly id: number };
+	{ readonly _tag: "Deleted"; readonly user: User } | { readonly _tag: "NotFound"; readonly id: number };
 
 /**
  * Constructors for {@link (DeleteResult:type)}.
